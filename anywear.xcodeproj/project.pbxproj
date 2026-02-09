@@ -1,0 +1,864 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		082A3CB574F1831DF79C69DC /* CityPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21E956B32B51D52BFA7EAE2C /* CityPickerView.swift */; };
+		12061E7AC0FDDCBE4D7663E7 /* Image+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF181E72F30D199981DE2361 /* Image+Extensions.swift */; };
+		1362EC45EDFB3913B8ED547A /* Pods_anywearTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5AA717D687DD0397C4A863C0 /* Pods_anywearTests.framework */; };
+		18E7FD3D0696843C1FB88278 /* Template.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AE5C1360C8AA5DAAD104B4B /* Template.swift */; };
+		24BC3C4B5EB4475D5B77BDE9 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9026F6357878B277852D9542 /* WeatherService.swift */; };
+		258E360E86E7B8471FA4AAE8 /* CommunityHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A93397B1A2DE9F09B5F69FB7 /* CommunityHubView.swift */; };
+		2718C42545EA5D4A5B32AC12 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3CEFBC264669A326D21CE5 /* Color+Theme.swift */; };
+		2D9CEB7B3F68CCFE70B3B7C4 /* StyleCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1B2F7BC6175580CCABC49F4 /* StyleCard.swift */; };
+		301ECF1FF01A80BAF9332F55 /* UseCaseOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF91D7900C5EC71AC30D5E94 /* UseCaseOption.swift */; };
+		3BFCFD0348B294AFC6BE027F /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3249AC35389C1C11AE706F /* Product.swift */; };
+		4348523E4510C4794169D4E2 /* ProductVisualizationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37D99758326D0DE050BE5BD /* ProductVisualizationService.swift */; };
+		4B0B1426CA2B11FC3183FEA3 /* PromptCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B3E43443AE33ACCBFBF6BF0 /* PromptCard.swift */; };
+		4D341490EEE74D317949A272 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FA03971EED423B270225D8D7 /* LaunchScreen.storyboard */; };
+		4EA0F07A86FF840E30046C7F /* WeatherData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4BDEAE9C3E4FB050BE65A47 /* WeatherData.swift */; };
+		5B2B37150CFC986228A54516 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EDC976206DE0A3821DE0888 /* MainTabView.swift */; };
+		67EF9D3A23EED6D91B89B779 /* LocationDateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4300EB770038E259E38BFBEA /* LocationDateView.swift */; };
+		689D9ACAC55FF337DC97EF68 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8DEFD4494D0E06790638873 /* SceneDelegate.swift */; };
+		74591C515D673337E7D5F085 /* TemplateRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A831A081F9BC45DF0D8B7015 /* TemplateRepository.swift */; };
+		7B8C14FE039F29CCA24F9E95 /* LoadingOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B9D72070CA877D89B177F5 /* LoadingOverlay.swift */; };
+		7E1D5C5F48ADE40B9168FAB1 /* ProductVisualizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4435C807D5087599B098E9B5 /* ProductVisualizationView.swift */; };
+		7E88310B73037EC2E8789788 /* UseCaseCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D38ADF8DAEA7EF8FEF3639F /* UseCaseCard.swift */; };
+		7FDF9269DA5B4FCCC8219A2B /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 614A6469CAB35222593D6B4C /* ResultView.swift */; };
+		824F37D1A967AA9234A95E95 /* CommunityPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F56B873A8A9457D1B550C7 /* CommunityPrompt.swift */; };
+		8302CFE3D5CA6AC021F0E9FB /* Pods_anywear.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE0184A89107BB8AA4A9E861 /* Pods_anywear.framework */; };
+		849445D97B3C9751C573AD1D /* StyleSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE59BBB1B361DC06EC65AE67 /* StyleSelectionView.swift */; };
+		891B8A29AC818C2BC3B1D1FA /* UserPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = B952BA2C912C69D9E116B1A2 /* UserPhoto.swift */; };
+		89386E84550A4445F8149B2E /* WeatherBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A46D65C4755F818D8BDABAD7 /* WeatherBadge.swift */; };
+		8D0AEA02784DE97BDB5BD1CC /* PromptListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6918342D083158A9A41FB1 /* PromptListView.swift */; };
+		940D2E17C4EF4F128F37ABED /* StyloApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A78C72AE90BB5EBBEE08EF4 /* StyloApp.swift */; };
+		9822BBF2FCB20C7253068EE1 /* EmailPasteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFF7CFB4F597FDE1F11F7CC6 /* EmailPasteView.swift */; };
+		989AC4648324373054DA5CA4 /* TemplateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F4C496699604129C1B2878 /* TemplateService.swift */; };
+		9C098A9FC3C606420B879A1E /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 564E14AB2F26DD244A44136E /* KeychainManager.swift */; };
+		9C153569D4C8D587805743F3 /* TemplateGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C4D263B94CA92F5C286B2A2 /* TemplateGalleryView.swift */; };
+		A0562E7B26348F83DDF5E970 /* ImagePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E875C38A2E8A6711CA685991 /* ImagePickerView.swift */; };
+		A5FA8796FCAB22C13610E844 /* PhotoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B4AB5CCD78750847D39DDE1 /* PhotoViewModel.swift */; };
+		A68A1D130F8C3A503B503B20 /* TemplateCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4D270E6EBF2D0E2AE80A032 /* TemplateCard.swift */; };
+		ADD6B5A0FCFDA9C14E1AAB87 /* PromptService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C35DC1BA34DC8CD195554F78 /* PromptService.swift */; };
+		ADEC60167F8AB80F8BC07BAE /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE8FBA5782869021538E65D /* GeminiService.swift */; };
+		B34EFBD050731A596311E08F /* CommunityPromptBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE3A3F09C19557D527521047 /* CommunityPromptBuilderView.swift */; };
+		B6267D85B336CCA1935AB3B0 /* PromptRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E31655A86EE7EF4FD590A4E5 /* PromptRepository.swift */; };
+		B8C3C04F67194C0CF09C9162 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE71751F763E3B36DB7CA0B4 /* SettingsView.swift */; };
+		BF913A11FDF61F4CEE431BA5 /* Prompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F2DA0FB12FE41FABB395EF /* Prompt.swift */; };
+		C22A764165CD8CF4D884D437 /* PromptBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B640A6537DF655718CE14E /* PromptBuilderView.swift */; };
+		C53AB495B753D3FB6B994258 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7994C0E0F26C99FC329469BB /* HomeView.swift */; };
+		C5BFE40919F664E947110203 /* Location.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC06628EA14AA5932B57239D /* Location.swift */; };
+		C9B9F6AEF9D906C73EB5A571 /* UseCaseSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7DFBC61BE9D601CD92A8A3F /* UseCaseSelectionView.swift */; };
+		D0635E2EC34F3A69BCB894A6 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CB6C4DCCEEA08669D483D1 /* Constants.swift */; };
+		D42937436C2965F54E79D9B5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341E42607AE86B674964350E /* AppDelegate.swift */; };
+		D6A580AE5359DFDD5FDDE484 /* ImageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439252B6F4B40887A031984E /* ImageService.swift */; };
+		DBDA574A8036111E067FA18B /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A96DE08D477BB54326C22A9 /* HistoryView.swift */; };
+		E64A132B67FB129D3CFB6150 /* StyleOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E80151785AD6EB02F96F1FE /* StyleOption.swift */; };
+		F00669DE7D80FF2E6C9BD4E2 /* TemplateDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B913030AB3673854DFC7CD0A /* TemplateDetailView.swift */; };
+		F2AECB7C509979B348852FC7 /* StyleOptionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 222E08D9C15FCDE56D22B5B3 /* StyleOptionTests.swift */; };
+		F3D92ED6EE95323C243B49E1 /* StyleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C02674B409F767BFB0BBD45 /* StyleViewModel.swift */; };
+		FAE1F188533C4F9CDA538D4E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DB529B992C69387561EFA22B /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		650BAAAF892088A51CBF7914 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9AF6A0D0380BAA10D9C28E7A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CD98384C904398D65678FB6A;
+			remoteInfo = anywear;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06BCD6365F9C50CDE36A9940 /* anywear.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = anywear.entitlements; sourceTree = "<group>"; };
+		0A96DE08D477BB54326C22A9 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		0C02674B409F767BFB0BBD45 /* StyleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleViewModel.swift; sourceTree = "<group>"; };
+		0C4D263B94CA92F5C286B2A2 /* TemplateGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateGalleryView.swift; sourceTree = "<group>"; };
+		0E80151785AD6EB02F96F1FE /* StyleOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleOption.swift; sourceTree = "<group>"; };
+		1138C81FE36E7DD0FFB5233E /* Pods-anywearTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-anywearTests.release.xcconfig"; path = "Target Support Files/Pods-anywearTests/Pods-anywearTests.release.xcconfig"; sourceTree = "<group>"; };
+		21E956B32B51D52BFA7EAE2C /* CityPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityPickerView.swift; sourceTree = "<group>"; };
+		222E08D9C15FCDE56D22B5B3 /* StyleOptionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleOptionTests.swift; sourceTree = "<group>"; };
+		25F56B873A8A9457D1B550C7 /* CommunityPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityPrompt.swift; sourceTree = "<group>"; };
+		27F2DA0FB12FE41FABB395EF /* Prompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prompt.swift; sourceTree = "<group>"; };
+		341E42607AE86B674964350E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3E28C6CA9DDCE82BBC9581AD /* anywear-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "anywear-Bridging-Header.h"; sourceTree = "<group>"; };
+		4300EB770038E259E38BFBEA /* LocationDateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationDateView.swift; sourceTree = "<group>"; };
+		439252B6F4B40887A031984E /* ImageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageService.swift; sourceTree = "<group>"; };
+		4435C807D5087599B098E9B5 /* ProductVisualizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductVisualizationView.swift; sourceTree = "<group>"; };
+		4B3E43443AE33ACCBFBF6BF0 /* PromptCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptCard.swift; sourceTree = "<group>"; };
+		4B6918342D083158A9A41FB1 /* PromptListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptListView.swift; sourceTree = "<group>"; };
+		564E14AB2F26DD244A44136E /* KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainManager.swift; sourceTree = "<group>"; };
+		5AA717D687DD0397C4A863C0 /* Pods_anywearTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_anywearTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B4AB5CCD78750847D39DDE1 /* PhotoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoViewModel.swift; sourceTree = "<group>"; };
+		614A6469CAB35222593D6B4C /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		6A78C72AE90BB5EBBEE08EF4 /* StyloApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyloApp.swift; sourceTree = "<group>"; };
+		77B640A6537DF655718CE14E /* PromptBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilderView.swift; sourceTree = "<group>"; };
+		7994C0E0F26C99FC329469BB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		7E36638649F41A9EF7BA32D0 /* Pods-anywearTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-anywearTests.debug.xcconfig"; path = "Target Support Files/Pods-anywearTests/Pods-anywearTests.debug.xcconfig"; sourceTree = "<group>"; };
+		7ED630AEE4AA6633FDDEEA28 /* anywear.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = anywear.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F3CEFBC264669A326D21CE5 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		8AE5C1360C8AA5DAAD104B4B /* Template.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Template.swift; sourceTree = "<group>"; };
+		8EDC976206DE0A3821DE0888 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		9026F6357878B277852D9542 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		95CB6C4DCCEEA08669D483D1 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		9D38ADF8DAEA7EF8FEF3639F /* UseCaseCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseCard.swift; sourceTree = "<group>"; };
+		A46D65C4755F818D8BDABAD7 /* WeatherBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherBadge.swift; sourceTree = "<group>"; };
+		A4A176EDCD6806C444784F40 /* Pods-anywear.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-anywear.release.xcconfig"; path = "Target Support Files/Pods-anywear/Pods-anywear.release.xcconfig"; sourceTree = "<group>"; };
+		A831A081F9BC45DF0D8B7015 /* TemplateRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateRepository.swift; sourceTree = "<group>"; };
+		A93397B1A2DE9F09B5F69FB7 /* CommunityHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityHubView.swift; sourceTree = "<group>"; };
+		AA3249AC35389C1C11AE706F /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		AE3A3F09C19557D527521047 /* CommunityPromptBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityPromptBuilderView.swift; sourceTree = "<group>"; };
+		AFF7CFB4F597FDE1F11F7CC6 /* EmailPasteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailPasteView.swift; sourceTree = "<group>"; };
+		B4BDEAE9C3E4FB050BE65A47 /* WeatherData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherData.swift; sourceTree = "<group>"; };
+		B7DFBC61BE9D601CD92A8A3F /* UseCaseSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseSelectionView.swift; sourceTree = "<group>"; };
+		B913030AB3673854DFC7CD0A /* TemplateDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateDetailView.swift; sourceTree = "<group>"; };
+		B952BA2C912C69D9E116B1A2 /* UserPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPhoto.swift; sourceTree = "<group>"; };
+		BF91D7900C5EC71AC30D5E94 /* UseCaseOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseOption.swift; sourceTree = "<group>"; };
+		C35DC1BA34DC8CD195554F78 /* PromptService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptService.swift; sourceTree = "<group>"; };
+		CF181E72F30D199981DE2361 /* Image+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Image+Extensions.swift"; sourceTree = "<group>"; };
+		D37D99758326D0DE050BE5BD /* ProductVisualizationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductVisualizationService.swift; sourceTree = "<group>"; };
+		D7DF477A9E36F0DA3FE3596C /* Pods-anywear.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-anywear.debug.xcconfig"; path = "Target Support Files/Pods-anywear/Pods-anywear.debug.xcconfig"; sourceTree = "<group>"; };
+		DAE8FBA5782869021538E65D /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		DB529B992C69387561EFA22B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DC06628EA14AA5932B57239D /* Location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Location.swift; sourceTree = "<group>"; };
+		DD1AB48DEA914CC91A17E414 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E1B2F7BC6175580CCABC49F4 /* StyleCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleCard.swift; sourceTree = "<group>"; };
+		E2F4C496699604129C1B2878 /* TemplateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateService.swift; sourceTree = "<group>"; };
+		E31655A86EE7EF4FD590A4E5 /* PromptRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptRepository.swift; sourceTree = "<group>"; };
+		E875C38A2E8A6711CA685991 /* ImagePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickerView.swift; sourceTree = "<group>"; };
+		E957DEC1069930305BBDE2F8 /* anywearTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = anywearTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE0184A89107BB8AA4A9E861 /* Pods_anywear.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_anywear.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE59BBB1B361DC06EC65AE67 /* StyleSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StyleSelectionView.swift; sourceTree = "<group>"; };
+		F0B9D72070CA877D89B177F5 /* LoadingOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingOverlay.swift; sourceTree = "<group>"; };
+		F4D270E6EBF2D0E2AE80A032 /* TemplateCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateCard.swift; sourceTree = "<group>"; };
+		F8DEFD4494D0E06790638873 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FA03971EED423B270225D8D7 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FE71751F763E3B36DB7CA0B4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		93BB3F9C0EAA35D63AE012FF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8302CFE3D5CA6AC021F0E9FB /* Pods_anywear.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF5D5B9D4A41AB9BD3B51399 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1362EC45EDFB3913B8ED547A /* Pods_anywearTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0153F8E7A4F93FE78136E1E6 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5B4AB5CCD78750847D39DDE1 /* PhotoViewModel.swift */,
+				0C02674B409F767BFB0BBD45 /* StyleViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		01AABD7FB1368FA054FB70F4 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D7DF477A9E36F0DA3FE3596C /* Pods-anywear.debug.xcconfig */,
+				A4A176EDCD6806C444784F40 /* Pods-anywear.release.xcconfig */,
+				7E36638649F41A9EF7BA32D0 /* Pods-anywearTests.debug.xcconfig */,
+				1138C81FE36E7DD0FFB5233E /* Pods-anywearTests.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		03074C97CE79332B2A3966AE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				06BCD6365F9C50CDE36A9940 /* anywear.entitlements */,
+				341E42607AE86B674964350E /* AppDelegate.swift */,
+				DD1AB48DEA914CC91A17E414 /* Info.plist */,
+				FA03971EED423B270225D8D7 /* LaunchScreen.storyboard */,
+				F8DEFD4494D0E06790638873 /* SceneDelegate.swift */,
+				6A78C72AE90BB5EBBEE08EF4 /* StyloApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		21E59C2E7CD537B8B5995373 /* anywear */ = {
+			isa = PBXGroup;
+			children = (
+				03074C97CE79332B2A3966AE /* App */,
+				3DA3BE8A30DC7094676F2B65 /* Models */,
+				CD4AE4CA7956D28FEFDB8621 /* Repositories */,
+				5F669A36888581C7F05319D1 /* Resources */,
+				CAC11FD9FFA91FA50B99785B /* Services */,
+				AD8913A17EDA676B7715CC8C /* Utilities */,
+				0153F8E7A4F93FE78136E1E6 /* ViewModels */,
+				D6E2FCF9589A74D718B5F569 /* Views */,
+			);
+			path = anywear;
+			sourceTree = "<group>";
+		};
+		225E1E190964904390CED1D0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EE0184A89107BB8AA4A9E861 /* Pods_anywear.framework */,
+				5AA717D687DD0397C4A863C0 /* Pods_anywearTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		22DEEF3D55B133DEE663A82E /* Product */ = {
+			isa = PBXGroup;
+			children = (
+				4435C807D5087599B098E9B5 /* ProductVisualizationView.swift */,
+			);
+			path = Product;
+			sourceTree = "<group>";
+		};
+		3DA3BE8A30DC7094676F2B65 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				25F56B873A8A9457D1B550C7 /* CommunityPrompt.swift */,
+				DC06628EA14AA5932B57239D /* Location.swift */,
+				AA3249AC35389C1C11AE706F /* Product.swift */,
+				27F2DA0FB12FE41FABB395EF /* Prompt.swift */,
+				0E80151785AD6EB02F96F1FE /* StyleOption.swift */,
+				8AE5C1360C8AA5DAAD104B4B /* Template.swift */,
+				BF91D7900C5EC71AC30D5E94 /* UseCaseOption.swift */,
+				B952BA2C912C69D9E116B1A2 /* UserPhoto.swift */,
+				B4BDEAE9C3E4FB050BE65A47 /* WeatherData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		42AD7FC837C351E78206F146 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				7994C0E0F26C99FC329469BB /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		484B11E93DA26C37F92DA73F /* Prompts */ = {
+			isa = PBXGroup;
+			children = (
+				77B640A6537DF655718CE14E /* PromptBuilderView.swift */,
+				4B6918342D083158A9A41FB1 /* PromptListView.swift */,
+			);
+			path = Prompts;
+			sourceTree = "<group>";
+		};
+		4FC31AC548FCD6F587CACC63 /* Community */ = {
+			isa = PBXGroup;
+			children = (
+				A93397B1A2DE9F09B5F69FB7 /* CommunityHubView.swift */,
+				AE3A3F09C19557D527521047 /* CommunityPromptBuilderView.swift */,
+			);
+			path = Community;
+			sourceTree = "<group>";
+		};
+		5F669A36888581C7F05319D1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3E28C6CA9DDCE82BBC9581AD /* anywear-Bridging-Header.h */,
+				DB529B992C69387561EFA22B /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7161E85DFD0762E5DA165201 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7ED630AEE4AA6633FDDEEA28 /* anywear.app */,
+				E957DEC1069930305BBDE2F8 /* anywearTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7A4973C66694A761759619E6 /* Templates */ = {
+			isa = PBXGroup;
+			children = (
+				B913030AB3673854DFC7CD0A /* TemplateDetailView.swift */,
+				0C4D263B94CA92F5C286B2A2 /* TemplateGalleryView.swift */,
+			);
+			path = Templates;
+			sourceTree = "<group>";
+		};
+		AC404289B795282D4ADB4850 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F0B9D72070CA877D89B177F5 /* LoadingOverlay.swift */,
+				4B3E43443AE33ACCBFBF6BF0 /* PromptCard.swift */,
+				E1B2F7BC6175580CCABC49F4 /* StyleCard.swift */,
+				F4D270E6EBF2D0E2AE80A032 /* TemplateCard.swift */,
+				9D38ADF8DAEA7EF8FEF3639F /* UseCaseCard.swift */,
+				A46D65C4755F818D8BDABAD7 /* WeatherBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AD8913A17EDA676B7715CC8C /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				95CB6C4DCCEEA08669D483D1 /* Constants.swift */,
+				564E14AB2F26DD244A44136E /* KeychainManager.swift */,
+				F390D508EFE0E357C891BDCE /* Extensions */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		B163530154B494E006459D8D /* anywearTests */ = {
+			isa = PBXGroup;
+			children = (
+				222E08D9C15FCDE56D22B5B3 /* StyleOptionTests.swift */,
+			);
+			path = anywearTests;
+			sourceTree = "<group>";
+		};
+		CAC11FD9FFA91FA50B99785B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DAE8FBA5782869021538E65D /* GeminiService.swift */,
+				439252B6F4B40887A031984E /* ImageService.swift */,
+				D37D99758326D0DE050BE5BD /* ProductVisualizationService.swift */,
+				C35DC1BA34DC8CD195554F78 /* PromptService.swift */,
+				E2F4C496699604129C1B2878 /* TemplateService.swift */,
+				9026F6357878B277852D9542 /* WeatherService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CD4AE4CA7956D28FEFDB8621 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				E31655A86EE7EF4FD590A4E5 /* PromptRepository.swift */,
+				A831A081F9BC45DF0D8B7015 /* TemplateRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		D6E2FCF9589A74D718B5F569 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				21E956B32B51D52BFA7EAE2C /* CityPickerView.swift */,
+				AFF7CFB4F597FDE1F11F7CC6 /* EmailPasteView.swift */,
+				0A96DE08D477BB54326C22A9 /* HistoryView.swift */,
+				E875C38A2E8A6711CA685991 /* ImagePickerView.swift */,
+				4300EB770038E259E38BFBEA /* LocationDateView.swift */,
+				8EDC976206DE0A3821DE0888 /* MainTabView.swift */,
+				614A6469CAB35222593D6B4C /* ResultView.swift */,
+				FE71751F763E3B36DB7CA0B4 /* SettingsView.swift */,
+				EE59BBB1B361DC06EC65AE67 /* StyleSelectionView.swift */,
+				B7DFBC61BE9D601CD92A8A3F /* UseCaseSelectionView.swift */,
+				4FC31AC548FCD6F587CACC63 /* Community */,
+				AC404289B795282D4ADB4850 /* Components */,
+				42AD7FC837C351E78206F146 /* Home */,
+				22DEEF3D55B133DEE663A82E /* Product */,
+				484B11E93DA26C37F92DA73F /* Prompts */,
+				7A4973C66694A761759619E6 /* Templates */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F390D508EFE0E357C891BDCE /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				7F3CEFBC264669A326D21CE5 /* Color+Theme.swift */,
+				CF181E72F30D199981DE2361 /* Image+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		FFC4A22342701DF0B5FF46B2 = {
+			isa = PBXGroup;
+			children = (
+				21E59C2E7CD537B8B5995373 /* anywear */,
+				B163530154B494E006459D8D /* anywearTests */,
+				7161E85DFD0762E5DA165201 /* Products */,
+				01AABD7FB1368FA054FB70F4 /* Pods */,
+				225E1E190964904390CED1D0 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1CB118261BEACD938F8544FF /* anywearTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6563894EBF5396A40E2C45A6 /* Build configuration list for PBXNativeTarget "anywearTests" */;
+			buildPhases = (
+				DED96BB50D70BB624C7904C7 /* [CP] Check Pods Manifest.lock */,
+				D63F97316C44141EEAC2575B /* Sources */,
+				AF5D5B9D4A41AB9BD3B51399 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				02A2FB32D4EE664E364A4474 /* PBXTargetDependency */,
+			);
+			name = anywearTests;
+			productName = anywearTests;
+			productReference = E957DEC1069930305BBDE2F8 /* anywearTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CD98384C904398D65678FB6A /* anywear */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10F6D2F7985C7C98EA0F55B /* Build configuration list for PBXNativeTarget "anywear" */;
+			buildPhases = (
+				C59E79BC5346D538EFCAC1AA /* [CP] Check Pods Manifest.lock */,
+				C7457C4F3F65446090F908A9 /* Sources */,
+				8D73FB42F15ECDC4BC97BA9A /* Resources */,
+				93BB3F9C0EAA35D63AE012FF /* Frameworks */,
+				0DCE75EFCE09EFAFDDA5E432 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = anywear;
+			productName = anywear;
+			productReference = 7ED630AEE4AA6633FDDEEA28 /* anywear.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9AF6A0D0380BAA10D9C28E7A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1CB118261BEACD938F8544FF = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					CD98384C904398D65678FB6A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = DFDCDCF3D3785F349F625931 /* Build configuration list for PBXProject "anywear" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FFC4A22342701DF0B5FF46B2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7161E85DFD0762E5DA165201 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CD98384C904398D65678FB6A /* anywear */,
+				1CB118261BEACD938F8544FF /* anywearTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8D73FB42F15ECDC4BC97BA9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAE1F188533C4F9CDA538D4E /* Assets.xcassets in Resources */,
+				4D341490EEE74D317949A272 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0DCE75EFCE09EFAFDDA5E432 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-anywear/Pods-anywear-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-anywear/Pods-anywear-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-anywear/Pods-anywear-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C59E79BC5346D538EFCAC1AA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-anywear-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DED96BB50D70BB624C7904C7 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-anywearTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C7457C4F3F65446090F908A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D42937436C2965F54E79D9B5 /* AppDelegate.swift in Sources */,
+				082A3CB574F1831DF79C69DC /* CityPickerView.swift in Sources */,
+				2718C42545EA5D4A5B32AC12 /* Color+Theme.swift in Sources */,
+				258E360E86E7B8471FA4AAE8 /* CommunityHubView.swift in Sources */,
+				824F37D1A967AA9234A95E95 /* CommunityPrompt.swift in Sources */,
+				B34EFBD050731A596311E08F /* CommunityPromptBuilderView.swift in Sources */,
+				D0635E2EC34F3A69BCB894A6 /* Constants.swift in Sources */,
+				9822BBF2FCB20C7253068EE1 /* EmailPasteView.swift in Sources */,
+				ADEC60167F8AB80F8BC07BAE /* GeminiService.swift in Sources */,
+				DBDA574A8036111E067FA18B /* HistoryView.swift in Sources */,
+				C53AB495B753D3FB6B994258 /* HomeView.swift in Sources */,
+				12061E7AC0FDDCBE4D7663E7 /* Image+Extensions.swift in Sources */,
+				A0562E7B26348F83DDF5E970 /* ImagePickerView.swift in Sources */,
+				D6A580AE5359DFDD5FDDE484 /* ImageService.swift in Sources */,
+				9C098A9FC3C606420B879A1E /* KeychainManager.swift in Sources */,
+				7B8C14FE039F29CCA24F9E95 /* LoadingOverlay.swift in Sources */,
+				C5BFE40919F664E947110203 /* Location.swift in Sources */,
+				67EF9D3A23EED6D91B89B779 /* LocationDateView.swift in Sources */,
+				5B2B37150CFC986228A54516 /* MainTabView.swift in Sources */,
+				A5FA8796FCAB22C13610E844 /* PhotoViewModel.swift in Sources */,
+				3BFCFD0348B294AFC6BE027F /* Product.swift in Sources */,
+				4348523E4510C4794169D4E2 /* ProductVisualizationService.swift in Sources */,
+				7E1D5C5F48ADE40B9168FAB1 /* ProductVisualizationView.swift in Sources */,
+				BF913A11FDF61F4CEE431BA5 /* Prompt.swift in Sources */,
+				C22A764165CD8CF4D884D437 /* PromptBuilderView.swift in Sources */,
+				4B0B1426CA2B11FC3183FEA3 /* PromptCard.swift in Sources */,
+				8D0AEA02784DE97BDB5BD1CC /* PromptListView.swift in Sources */,
+				B6267D85B336CCA1935AB3B0 /* PromptRepository.swift in Sources */,
+				ADD6B5A0FCFDA9C14E1AAB87 /* PromptService.swift in Sources */,
+				7FDF9269DA5B4FCCC8219A2B /* ResultView.swift in Sources */,
+				689D9ACAC55FF337DC97EF68 /* SceneDelegate.swift in Sources */,
+				B8C3C04F67194C0CF09C9162 /* SettingsView.swift in Sources */,
+				2D9CEB7B3F68CCFE70B3B7C4 /* StyleCard.swift in Sources */,
+				E64A132B67FB129D3CFB6150 /* StyleOption.swift in Sources */,
+				849445D97B3C9751C573AD1D /* StyleSelectionView.swift in Sources */,
+				F3D92ED6EE95323C243B49E1 /* StyleViewModel.swift in Sources */,
+				940D2E17C4EF4F128F37ABED /* StyloApp.swift in Sources */,
+				18E7FD3D0696843C1FB88278 /* Template.swift in Sources */,
+				A68A1D130F8C3A503B503B20 /* TemplateCard.swift in Sources */,
+				F00669DE7D80FF2E6C9BD4E2 /* TemplateDetailView.swift in Sources */,
+				9C153569D4C8D587805743F3 /* TemplateGalleryView.swift in Sources */,
+				74591C515D673337E7D5F085 /* TemplateRepository.swift in Sources */,
+				989AC4648324373054DA5CA4 /* TemplateService.swift in Sources */,
+				7E88310B73037EC2E8789788 /* UseCaseCard.swift in Sources */,
+				301ECF1FF01A80BAF9332F55 /* UseCaseOption.swift in Sources */,
+				C9B9F6AEF9D906C73EB5A571 /* UseCaseSelectionView.swift in Sources */,
+				891B8A29AC818C2BC3B1D1FA /* UserPhoto.swift in Sources */,
+				89386E84550A4445F8149B2E /* WeatherBadge.swift in Sources */,
+				4EA0F07A86FF840E30046C7F /* WeatherData.swift in Sources */,
+				24BC3C4B5EB4475D5B77BDE9 /* WeatherService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63F97316C44141EEAC2575B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2AECB7C509979B348852FC7 /* StyleOptionTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		02A2FB32D4EE664E364A4474 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CD98384C904398D65678FB6A /* anywear */;
+			targetProxy = 650BAAAF892088A51CBF7914 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		41F45C962841A4E3692C6E6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = anywear/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		591D09BA2EA40D84CF56A852 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A4A176EDCD6806C444784F40 /* Pods-anywear.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = anywear/App/anywear.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = anywear/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anywear.app;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "anywear/Resources/anywear-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5DDF27CA5054489FFE3F69EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D7DF477A9E36F0DA3FE3596C /* Pods-anywear.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = anywear/App/anywear.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = anywear/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anywear.app;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "anywear/Resources/anywear-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		83A444370DF278BF4887C3D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7E36638649F41A9EF7BA32D0 /* Pods-anywearTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anywear.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/anywear.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/anywear";
+			};
+			name = Debug;
+		};
+		B751FF24B3150CCCBA2CB474 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1138C81FE36E7DD0FFB5233E /* Pods-anywearTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anywear.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/anywear.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/anywear";
+			};
+			name = Release;
+		};
+		C6EE63D492CCC3565E9C8DF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = anywear/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6563894EBF5396A40E2C45A6 /* Build configuration list for PBXNativeTarget "anywearTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83A444370DF278BF4887C3D1 /* Debug */,
+				B751FF24B3150CCCBA2CB474 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B10F6D2F7985C7C98EA0F55B /* Build configuration list for PBXNativeTarget "anywear" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5DDF27CA5054489FFE3F69EC /* Debug */,
+				591D09BA2EA40D84CF56A852 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DFDCDCF3D3785F349F625931 /* Build configuration list for PBXProject "anywear" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6EE63D492CCC3565E9C8DF0 /* Debug */,
+				41F45C962841A4E3692C6E6D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9AF6A0D0380BAA10D9C28E7A /* Project object */;
+}
