@@ -2,129 +2,72 @@
 
 ## Transform Your Photos with AI
 
-anywear is a comprehensive photo editing platform that leverages AI to help you create stunning visual content. Originally designed as a fashion styling app, anywear has been completely redesigned to compete with industry leaders like Fotor while adding unique product visualization capabilities.
+anywear is an iOS photo editing app that leverages AI to help you create stunning visual content. Built with SwiftUI and powered by Google Gemini API.
 
-## Key Features
+## 🚀 TL;DR - Quick Start
 
-### 🎨 Template-Based Editing
-- Professionally designed templates for various use cases
-- Categories: Fashion & Style, Social Media, Business, Creative, Product Visualization
-- One-tap application for instant results
+1. Clone the repo
+2. Run `pod install`
+3. Open `anywear.xcworkspace` in Xcode
+4. Add your [Google Gemini API key](https://aistudio.google.com/)
+5. Build and run!
 
-### 💬 Intelligent Prompts
-- Create custom prompts for unique AI-generated images
-- Access popular prompts inspired by the gpt4o-image-prompts repository
-- Build upon community-shared ideas through the Nanobanana system
+## ✨ Key Features
 
-### 👥 Product Visualization
-- **Unique Feature**: Visualize products from promotional emails on yourself
-- Perfect for customers who receive marketing emails from brands like GANT
-- See how downcoats, leisure suits, jeans, and other apparel would look on you
+- ** Templates**: Professionally designed templates for fashion, social media, business
+- **Smart Prompts**: AI-powered prompt generation with community sharing
+- ** Product Visualization**: See how clothing from promotional emails looks on you
+- **Community Hub**: Share and discover creative prompts (Nanobanana system)
+- **Free Advanced Tools**: No paywalls for essential editing features
 
-### 🌐 Nanobanana Community Hub
-- Share your own creative prompts with the community
-- Discover and try prompts created by other users
-- Collaborative environment for creative inspiration
+## 📱 User Stories
 
-### 🔓 Free Advanced Features
-- All core editing capabilities available without subscription
-- Premium features with reasonable limits for free users
-- No paywalls for essential functionality
+As a **casual user**, I want to use templates to create polished images without design skills.
 
-## User Stories
+As a **creative user**, I want to explore trending prompts for inspiration.
 
-### Story 1: Template-Based Creation
-As a casual user who wants quick results, I want to select from professionally designed templates, so that I can create polished images without design expertise.
+As an **experienced user**, I want to create custom prompts for unique results.
 
-### Story 2: Popular Prompt Generation
-As a creative user seeking inspiration, I want to explore trending prompts from community, so that I can discover new creative possibilities.
+As a **collaborative creator**, I want to share and discover community prompts.
 
-### Story 3: Custom Prompt Creation
-As an experienced user with specific vision, I want to create images using my own prompts, so that I can achieve unique and personalized results.
+As a **budget-conscious user**, I want advanced editing tools without subscription fees.
 
-### Story 4: Nanobanana Mutual Prompts
-As a collaborative creator, I want to engage with the Nanobanana prompt system, so that I can contribute to and benefit from community creativity.
-
-### Story 5: Advanced Features Without Pro Membership
-As a budget-conscious user, I want to access advanced editing tools, so that I don't need to pay for premium features.
-
-## Special Feature: Email Product Visualization
-
-Have you ever received a promotional email from your favorite brand and wondered how their latest coat, suit, or pair of jeans would look on you? With anywear's unique product visualization feature:
-
-1. Receive a promotional email (like from GANT)
-2. Copy the product information from the email
-3. Open anywear and paste the content
-4. Take or upload a photo of yourself
-5. See yourself wearing the promoted product in seconds!
-
-This feature solves a common customer pain point and sets anywear apart from competitors.
-
-## Getting Started
+## 🛠️ Development Setup
 
 ### Prerequisites
-- iOS 14.0 or later
-- Google Gemini API key (free from aistudio.google.com)
+- iOS 14.0+
+- Xcode 12.0+
+- Google Gemini API key (free at [aistudio.google.com](https://aistudio.google.com))
 
 ### Installation
-1. Clone the repository
-2. Run `pod install` to install dependencies
-3. Open `anywear.xcworkspace` in Xcode
-4. Add your Google Gemini API key in Settings
-5. Build and run the app
+```bash
+git clone https://github.com/bluehawana/anywear-swift-ios.git
+cd anywear-swift-ios
+pod install
+open anywear.xcworkspace
+```
 
-### API Keys
-- **Google Gemini**: Required for AI image generation (get free key at aistudio.google.com)
-- **Open-Meteo**: For weather data (free, no API key required)
+Add your API key in the app Settings and you're ready to go!
 
-## Architecture
+## 📚 Documentation
 
-The app follows a clean MVVM architecture with the following key components:
+For detailed information, see:
+- [Redesign Plan](docs/REDESIGN_PLAN.md) - Complete transformation strategy
+- [Implementation Guide](docs/IMPLEMENTATION_PLAN.md) - Technical architecture
+- [Product Visualization](docs/PRODUCT_VISUALIZATION_FEATURE_SUMMARY.md) - Special email integration feature
+- [User Requirements](docs/USER_REQUIREMENTS_IMPLEMENTATION.md) - Detailed user stories
 
-### Models
-- `Template`: Pre-designed editing templates
-- `Prompt`: Custom and community-shared prompts
-- `Product`: Product information parsed from promotional emails
-- `CommunityPrompt`: Shared prompts in the Nanobanana system
+## 🤝 Contributing
 
-### Services
-- `TemplateService`: Manages template operations
-- `PromptService`: Handles prompt creation and management
-- `ProductVisualizationService`: Specialized service for product visualization
-- `GeminiService`: Google Gemini API integration
+1. Fork it
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a new Pull Request
 
-### Repositories
-- `TemplateRepository`: Template data storage
-- `PromptRepository`: Prompt data storage
+## 📄 License
 
-### Views
-- `MainTabView`: Central navigation hub
-- `HomeView`: Entry point with featured content
-- `TemplateGalleryView`: Browse and select templates
-- `PromptListView`: Manage custom and community prompts
-- `CommunityHubView`: Nanobanana community interface
-- `ProductVisualizationView`: Specialized product visualization interface
-
-## Contributing
-
-We welcome contributions to enhance the anywear platform. Whether it's adding new templates, improving the prompt system, or expanding product visualization capabilities, your input is valuable.
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Acknowledgments
-
-- Powered by Google Gemini AI
-- Weather data provided by Open-Meteo
-- UI components built with SwiftUI
-- Image handling with Kingfisher
-- Auto-layout with SnapKit
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
